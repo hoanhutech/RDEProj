@@ -1,0 +1,13 @@
+□ Redis Down
+
+□ Redis Restart
+
+□ kill -9
+
+□ Power Off
+
+□ WAL Corruption
+
+□ ACK Delay
+
+□ Network Timeout
